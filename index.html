@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逢甲大學｜校園 3D 導覽 · 第三版</title>
+<link rel="stylesheet" href="css/style.css">
+<body data-mode="orbit"><div id=marks><svg><path/></svg></div>
+<header><small>FENG CHIA UNIVERSITY · 03</small><h1>逢甲大學 · 校園導覽</h1><div id=hint>拖曳旋轉　右鍵平移　滾輪縮放　點名稱看近景</div></header>
+<div id=corner><span id=comp><b>N</b><br>▲</span><select id=pick aria-label="選擇校園建築"><option value="">全校鳥瞰</option></select></div>
+<div id=sheet hidden></div><aside id=info hidden><button id=back>✕</button><div id=describe></div></aside>
+<section id=pano hidden><div><b id=pTitle></b><button id=exitP>關閉 ×</button></div></section><div id=journey hidden><b id=status></b><div id=flightControls><button id=prev>上站</button> <button id=hold>暫停</button> <button id=next>下站</button></div><button id=quit>回全校</button></div>
+<div id=pad hidden><button data-k=w aria-label=前進>▲</button><button data-k=a aria-label=向左>◀</button><button data-k=s aria-label=後退>▼</button><button data-k=d aria-label=向右>▶</button></div>
+<nav><button id=fly>飛行導覽</button><button id=walk>步行</button><button id=spin>自動旋轉</button><button id=labels class=on>名稱</button><button id=levels aria-pressed="false" title="在地圖標示地上層數">樓層</button><button id=sky>俯視</button><button id=light>夕照</button><button id=minus>－</button><button id=plus>＋</button><button id=reset>復位</button></nav>
+<footer>外觀與高度部分推估 ・ <a target=_blank href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> ・ <a target=_blank href="https://web.admission.fcu.edu.tw/114/college/spc/fcumap.pdf">校方平面圖</a> ・ <a target=_blank href="https://www.google.com/maps/@24.1798,120.6487,17z/data=!3m1!1e3">衛星圖</a></footer>
+<script src="js/three.min.js"></script>
+<script src="js/campus-data.js"></script>
+<script src="js/01-scene.js"></script>
+<script src="js/02-ground.js"></script>
+<script src="js/03-building-tools.js"></script>
+<script src="js/04-buildings.js"></script>
+<script src="js/05-labels-and-sheet.js"></script>
+<script src="js/06-walk-and-fly.js"></script>
+<script src="js/07-camera-and-input.js"></script>
+</html>
